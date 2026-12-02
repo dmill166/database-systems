@@ -1,0 +1,44 @@
+# Purpose: Keeps Python caches and local virtual environments out of the repo.
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local / instructor-only (never publish solutions here)
+solutions/
+*-solution.py
+*_solution.py
+*.key
+secrets.*
+
+# Shared checker fetched by CI (cs-teaching), never committed
+.cs-teaching/
+
+# Local database files and dumps (data comes from seed scripts, never a dump)
+*.sqlite
+*.db
+*.dump
+pgdata/

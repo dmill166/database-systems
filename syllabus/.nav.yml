@@ -1,0 +1,8 @@
+# Purpose: Navigation order and titles for the syllabus pages.
+# Pulled into dakotalearns at build time, so this repo owns its own nav.
+title: Syllabus & schedule
+nav:
+  - Syllabus: index.md
+  - Schedule (sample term): schedule.md
+  - Design rationale: design_rationale.md
+  - Outcomes map (ABET/CS2023): outcomes_map_abet_cs2023.md

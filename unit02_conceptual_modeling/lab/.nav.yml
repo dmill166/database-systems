@@ -1,0 +1,6 @@
+# Purpose: Navigation title and order for Unit 2's in-class labs.
+title: "Labs"
+nav:
+  - 2a_entities_and_relationships
+  - 2b_weak_and_associative
+  - 2c_reading_other_notations

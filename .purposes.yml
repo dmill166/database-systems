@@ -1,0 +1,7 @@
+# purpose: Purpose lines for files that cannot carry their own comment (read by cs-teaching tools/file_map.py).
+"LICENSE": "License for the course code (PolyForm Noncommercial 1.0.0)."
+"tools/integrity_config.json": "This course's data for the integrity scan: course-code patterns, the reviewed mention baseline, and private-reference patterns."
+".devcontainer/devcontainer.json": "Dev container definition: the course's Python + PostgreSQL environment for Docker Desktop or GitHub Codespaces."
+"unit01_database_concepts/*/starter/items.csv": "Practice data: the gear library's item catalog (synthetic)."
+"unit01_database_concepts/checkpoint/starter/members.csv": "Practice data: gear-library members (synthetic names, example.org emails)."
+"unit01_database_concepts/checkpoint/starter/loans.csv": "Practice data: gear-library loans; an empty returned field means the loan is open."

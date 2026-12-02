@@ -1,0 +1,4 @@
+# Purpose: Navigation title and page order for Unit 6.
+title: "Unit 6 · Database Programming"
+nav:
+  - index.md

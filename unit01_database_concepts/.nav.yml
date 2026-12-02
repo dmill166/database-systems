@@ -1,0 +1,7 @@
+# Purpose: Navigation title and page order for Unit 1.
+# Lecture first, then the in-class labs, then the homework checkpoint.
+title: "Unit 1 · Database Concepts & Architecture"
+nav:
+  - index.md
+  - lab
+  - checkpoint

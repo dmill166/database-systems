@@ -1,0 +1,4 @@
+loan_id,item_id,member_id,checked_out,returned
+L1,T01,M1,2027-01-04,2027-01-11
+L2,S02,M2,2027-01-09,
+L3,P01,M1,2027-01-10,

@@ -1,0 +1,38 @@
+# Purpose: The two containers behind the course environment: a Python
+#   workspace and a PostgreSQL server that share one network, so the
+#   database is always at localhost:5432 from inside the workspace.
+# Credentials are deliberately simple and local-only: this database holds
+# practice data, never anything real, and is never exposed to the internet.
+services:
+  app:
+    image: mcr.microsoft.com/devcontainers/python:1-3.12-bookworm
+    volumes:
+      - ../..:/workspaces:cached
+    command: sleep infinity
+    # Share the database container's network: "localhost" means the database.
+    network_mode: service:db
+
+  db:
+    image: postgres:18
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: student
+      POSTGRES_PASSWORD: student
+      POSTGRES_DB: course
+    volumes:
+      # PostgreSQL 18 images keep data under /var/lib/postgresql/18/...;
+      # mounting the parent keeps your practice data across restarts.
+      - pgdata:/var/lib/postgresql
+      # Runs once, the first time the database starts with an empty volume.
+      - ./initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U student -d course"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Unit 8 adds a MongoDB service here; it is left out until then so the
+  # first-week environment stays as small and fast to start as possible.
+
+volumes:
+  pgdata:

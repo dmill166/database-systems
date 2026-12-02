@@ -1,0 +1,4 @@
+# Purpose: Navigation title and page order for Unit 3.
+title: "Unit 3 · The Relational Model & Relational Algebra"
+nav:
+  - index.md

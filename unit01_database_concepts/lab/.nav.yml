@@ -1,0 +1,5 @@
+# Purpose: Navigation title and order for Unit 1's in-class labs.
+title: "Labs"
+nav:
+  - 1a_environment_and_git
+  - 1b_file_based_crud

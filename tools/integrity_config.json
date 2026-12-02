@@ -1,0 +1,22 @@
+{
+  "_readme": "Course data for tools/integrity_scan.py (the engine stays course-agnostic). course_code_patterns: regexes for university course codes that must never name OUR courses. name_baseline: the human-reviewed occurrence count per file - every entry is a deliberate alignment reference; ANY drift fails check v until a human re-reviews and updates this file. Review record as of 2026-12-01 (scaffold; Dakota to re-review before first push).",
+  "course": "Database Systems",
+  "course_code_patterns": [
+    "CS ?3810"
+  ],
+  "name_baseline": {
+    "AGENTS.md": 1,
+    "README.md": 1
+  },
+  "private_reference_patterns": [
+    "life-os",
+    "_author_inputs",
+    "author_inputs",
+    "session_transcript_",
+    "00_core/voice",
+    "msudenver-cs3810",
+    "questions_for_mota",
+    "Mota"
+  ],
+  "_readme_private_refs": "private_reference_patterns: names of private repos, voice files and private planning sources that must never appear in public content (check vi). Markers cite voice sources by code instead; codes resolve in the private voice index."
+}

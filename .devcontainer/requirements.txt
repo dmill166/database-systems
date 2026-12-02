@@ -1,0 +1,4 @@
+# Purpose: Python packages every unit's starter code and checkers may use.
+#   Kept short on purpose; later units add packages only when they teach them.
+psycopg[binary]>=3.2
+pytest>=8

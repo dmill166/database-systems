@@ -1,0 +1,5 @@
+# Purpose: Navigation title and order for Unit 2's homework.
+title: "Homework"
+nav:
+  - 2a_food_bank
+  - 2b_esports_league

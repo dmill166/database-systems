@@ -1,0 +1,6 @@
+# Purpose: Navigation title and page order for Unit 2.
+title: "Unit 2 · Conceptual Modeling"
+nav:
+  - index.md
+  - lab
+  - checkpoint
